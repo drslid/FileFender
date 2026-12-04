@@ -3,7 +3,7 @@
 # the build platform, and the final stage only copies files, so no emulation is needed.
 # Base images use plain tags: the weekly release rebuild picks up their security fixes.
 
-FROM --platform=$BUILDPLATFORM rust:1.99-slim-trixie AS build
+FROM --platform=$BUILDPLATFORM rust:1.100-slim-trixie AS build
 ARG TARGETARCH
 ARG BUILDARCH
 ARG TINI_VERSION=v0.19.0
